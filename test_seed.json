@@ -1,0 +1,40 @@
+{
+  "printers": [
+    {
+      "id": "P1",
+      "name": "Printer 1",
+      "jobs": [
+        {
+          "id": "J1",
+          "projectId": "A",
+          "printerId": "P1",
+          "startAt": "2025-08-21T09:00:00Z",
+          "endAt": "2025-08-21T10:00:00Z",
+          "deadlineAt": "2025-08-21T11:00:00Z"
+        },
+        {
+          "id": "J2",
+          "projectId": "B",
+          "printerId": "P1",
+          "startAt": "2025-08-21T12:00:00Z",
+          "endAt": "2025-08-21T13:00:00Z",
+          "deadlineAt": "2025-08-21T14:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Printer 2",
+      "jobs": [
+        {
+          "id": "J3",
+          "projectId": "C",
+          "printerId": "P2",
+          "startAt": "2025-08-21T08:00:00Z",
+          "endAt": "2025-08-21T09:30:00Z",
+          "deadlineAt": "2025-08-21T10:30:00Z"
+        }
+      ]
+    }
+  ]
+}

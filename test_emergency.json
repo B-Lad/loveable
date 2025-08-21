@@ -1,0 +1,10 @@
+{
+  "id": "EMG001",
+  "items": [
+    {"itemId": "ITEM1", "durationMinutes": 45},
+    {"itemId": "ITEM2", "durationMinutes": 30}
+  ],
+  "earliestStartAt": "2025-08-21T10:30:00Z",
+  "deadlineAt": "2025-08-21T16:00:00Z",
+  "canSplit": true
+}
